@@ -1,0 +1,1 @@
+Empty wiki, which is used as image hosting for README.md
